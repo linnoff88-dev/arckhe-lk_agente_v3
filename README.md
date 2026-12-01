@@ -1,34 +1,36 @@
-ï»¿# ê°Å¸Å½â¢ê¯Â¸Â LiveKit Agent V3 - VersêÂ£o Isolada
+[![arckhe-lk_agente_v3 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lk_agente_v3/)
 
-**VersêÂ£o:** 3.0
+# 🎙️ LiveKit Agent V3 - Versão Isolada
+
+**Versão:** 3.0
 **Data:** Outubro 2025
-**Status:** EstêÂ¡vel e Funcional
+**Status:** Estável e Funcional
 
 ---
 
-## ê°Å¸ââ¹ Sobre
+## 📋 Sobre
 
-Agente de voz simples em portuguêÂªs brasileiro para LiveKit.
+Agente de voz simples em português brasileiro para LiveKit.
 
-### ê¢ÅÂ¨ CaracterêÂ­sticas:
-- ê¢Åâ¦ **STT:** Deepgram Nova-2 (portuguêÂªs brasileiro)
-- ê¢Åâ¦ **LLM:** OpenAI GPT-4o-mini
-- ê¢Åâ¦ **TTS:** OpenAI TTS (voz "alloy")
-- ê¢Åâ¦ **Idioma:** PortuguêÂªs brasileiro natural
+### ✨ Características:
+- ✅ **STT:** Deepgram Nova-2 (português brasileiro)
+- ✅ **LLM:** OpenAI GPT-4o-mini
+- ✅ **TTS:** OpenAI TTS (voz "alloy")
+- ✅ **Idioma:** Português brasileiro natural
 
-### ê°Å¸âºÂ ê¯Â¸Â Ferramentas DisponêÂ­veis:
+### 🛠️ Ferramentas Disponíveis:
 
 1. **`get_current_time()`** - Consulta hora e data
-   - Exemplo: _"Que horas sêÂ£o?"_
-   - Exemplo: _"Que dia êÂ© hoje?"_
+   - Exemplo: _"Que horas são?"_
+   - Exemplo: _"Que dia é hoje?"_
 
 2. **`get_weather(city)`** - Clima simulado
-   - Exemplo: _"Como estêÂ¡ o tempo em SêÂ£o Paulo?"_
+   - Exemplo: _"Como está o tempo em São Paulo?"_
    - Exemplo: _"Qual a temperatura no Rio?"_
 
 ---
 
-## ê°Å¸Å¡â¬ InstalaêÂ§êÂ£o
+## 🚀 Instalação
 
 ### 1. **Requisitos:**
 - Python 3.10+
@@ -52,12 +54,12 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-### 4. **Instalar dependêÂªncias:**
+### 4. **Instalar dependências:**
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. **Configurar variêÂ¡veis de ambiente:**
+### 5. **Configurar variáveis de ambiente:**
 
 Copie `.env.example` para `.env`:
 ```bash
@@ -75,96 +77,96 @@ DEEPGRAM_API_KEY=...
 
 ---
 
-## ê°Å¸Å½Â¬ Como Usar
+## 🎬 Como Usar
 
-### **OpêÂ§êÂ£o 1: Script de inicializaêÂ§êÂ£o (Windows)**
+### **Opção 1: Script de inicialização (Windows)**
 ```bash
 start.bat
 ```
 
-### **OpêÂ§êÂ£o 2: Comando direto**
+### **Opção 2: Comando direto**
 ```bash
 python agent.py dev
 ```
 
-### **OpêÂ§êÂ£o 3: Em produêÂ§êÂ£o**
+### **Opção 3: Em produção**
 ```bash
 python agent.py start
 ```
 
 ---
 
-## ê°Å¸âÂ¬ Exemplos de Uso
+## 💬 Exemplos de Uso
 
-ApêÂ³s iniciar o agente, conecte-se via LiveKit client e teste:
+Após iniciar o agente, conecte-se via LiveKit client e teste:
 
 ### Consultar Hora:
 ```
-ê°Å¸âÂ¤ "Que horas sêÂ£o?"
-ê°Å¸Â¤â "Agora sêÂ£o 14:35. Hoje êÂ© sexta-feira, 12 de outubro de 2025."
+👤 "Que horas são?"
+🤖 "Agora são 14:35. Hoje é sexta-feira, 12 de outubro de 2025."
 
-ê°Å¸âÂ¤ "Que horas sêÂ£o em Nova York?"
-ê°Å¸Â¤â "Em Nova York, agora sêÂ£o 07:35. Hoje êÂ© sexta-feira, 12 de outubro de 2025."
+👤 "Que horas são em Nova York?"
+🤖 "Em Nova York, agora são 07:35. Hoje é sexta-feira, 12 de outubro de 2025."
 ```
 
 ### Consultar Clima:
 ```
-ê°Å¸âÂ¤ "Como estêÂ¡ o tempo em SêÂ£o Paulo?"
-ê°Å¸Â¤â "ê¢Ëâ¬ê¯Â¸Â PrevisêÂ£o para SêÂ£o Paulo:
-     ê¢â¬Â¢ CondiêÂ§êÂ£o: ensolarado
-     ê¢â¬Â¢ Temperatura: 28êÂ°C (sensaêÂ§êÂ£o de 30êÂ°C)
-     ê¢â¬Â¢ Umidade: 65%
-     ê¢â¬Â¢ Vento: 15 km/h"
+👤 "Como está o tempo em São Paulo?"
+🤖 "☀️ Previsão para São Paulo:
+     • Condição: ensolarado
+     • Temperatura: 28°C (sensação de 30°C)
+     • Umidade: 65%
+     • Vento: 15 km/h"
 
-ê°Å¸âÂ¤ "Qual a temperatura no Rio?"
-ê°Å¸Â¤â "ê°Å¸ÅÂ§ê¯Â¸Â PrevisêÂ£o para Rio de Janeiro:
-     ê¢â¬Â¢ CondiêÂ§êÂ£o: chuvoso
-     ê¢â¬Â¢ Temperatura: 22êÂ°C (sensaêÂ§êÂ£o de 20êÂ°C)
-     ê¢â¬Â¢ Umidade: 85%
-     ê¢â¬Â¢ Vento: 20 km/h"
+👤 "Qual a temperatura no Rio?"
+🤖 "🌧️ Previsão para Rio de Janeiro:
+     • Condição: chuvoso
+     • Temperatura: 22°C (sensação de 20°C)
+     • Umidade: 85%
+     • Vento: 20 km/h"
 ```
 
-### ConversaêÂ§êÂ£o Geral:
+### Conversação Geral:
 ```
-ê°Å¸âÂ¤ "Oi, tudo bem?"
-ê°Å¸Â¤â "OlêÂ¡! Tudo êÂ³timo, obrigado! Como posso te ajudar hoje?"
+👤 "Oi, tudo bem?"
+🤖 "Olá! Tudo ótimo, obrigado! Como posso te ajudar hoje?"
 
-ê°Å¸âÂ¤ "Me conte uma piada"
-ê°Å¸Â¤â "Por que o livro de matemêÂ¡tica se suicidou? Porque tinha muitos problemas!"
+👤 "Me conte uma piada"
+🤖 "Por que o livro de matemática se suicidou? Porque tinha muitos problemas!"
 ```
 
 ---
 
-## ê°Å¸âÂ Estrutura de Arquivos
+## 📁 Estrutura de Arquivos
 
 ```
 lk_agente_v3/
-ê¢âÅê¢ââ¬ê¢ââ¬ agent.py            # CêÂ³digo principal do agente
-ê¢âÅê¢ââ¬ê¢ââ¬ requirements.txt    # DependêÂªncias Python
-ê¢âÅê¢ââ¬ê¢ââ¬ .env.example       # Template de configuraêÂ§êÂ£o
-ê¢âÅê¢ââ¬ê¢ââ¬ .env               # ConfiguraêÂ§êÂ£o (nêÂ£o versionado)
-ê¢âÅê¢ââ¬ê¢ââ¬ start.bat          # Script de inicializaêÂ§êÂ£o (Windows)
-ê¢âÅê¢ââ¬ê¢ââ¬ README.md          # Esta documentaêÂ§êÂ£o
-ê¢ââê¢ââ¬ê¢ââ¬ venv/              # Ambiente virtual (criado apêÂ³s instalaêÂ§êÂ£o)
+├── agent.py            # Código principal do agente
+├── requirements.txt    # Dependências Python
+├── .env.example       # Template de configuração
+├── .env               # Configuração (não versionado)
+├── start.bat          # Script de inicialização (Windows)
+├── README.md          # Esta documentação
+└── venv/              # Ambiente virtual (criado após instalação)
 ```
 
 ---
 
-## ê°Å¸âÂ§ ConfiguraêÂ§êÂ£o AvanêÂ§ada
+## 🔧 Configuração Avançada
 
 ### Mudar Voz do TTS:
 
 Edite `agent.py` na linha 127:
 ```python
 tts=openai.TTS(
-    voice="alloy"  # OpêÂ§êÂµes: alloy, echo, fable, onyx, nova, shimmer
+    voice="alloy"  # Opções: alloy, echo, fable, onyx, nova, shimmer
 )
 ```
 
-**Vozes disponêÂ­veis:**
-- `alloy` - Voz neutra (padrêÂ£o)
+**Vozes disponíveis:**
+- `alloy` - Voz neutra (padrão)
 - `echo` - Voz masculina
-- `fable` - Voz britêÂ¢nica
+- `fable` - Voz britânica
 - `onyx` - Voz profunda
 - `nova` - Voz feminina
 - `shimmer` - Voz suave
@@ -185,52 +187,52 @@ logging.basicConfig(level=logging.WARNING)  # Menos verboso
 
 ---
 
-## ê°Å¸Ââº Troubleshooting
+## 🐛 Troubleshooting
 
 ### Problema: "ModuleNotFoundError: No module named 'livekit'"
 
-**SoluêÂ§êÂ£o:**
+**Solução:**
 ```bash
 # Certifique-se de estar no ambiente virtual
 venv\Scripts\activate
 
-# Reinstale as dependêÂªncias
+# Reinstale as dependências
 pip install -r requirements.txt
 ```
 
 ### Problema: "Invalid API key"
 
-**SoluêÂ§êÂ£o:**
-- Verifique se `.env` existe e estêÂ¡ configurado corretamente
-- Confirme que as chaves API estêÂ£o vêÂ¡lidas
-- Certifique-se de nêÂ£o ter espaêÂ§os extras no `.env`
+**Solução:**
+- Verifique se `.env` existe e está configurado corretamente
+- Confirme que as chaves API estão válidas
+- Certifique-se de não ter espaços extras no `.env`
 
-### Problema: Agente nêÂ£o responde em portuguêÂªs
+### Problema: Agente não responde em português
 
-**SoluêÂ§êÂ£o:**
-- Verifique se o STT estêÂ¡ configurado como `pt-BR` (linha 118-120)
-- Confirme que as instruêÂ§êÂµes do agente estêÂ£o em portuguêÂªs (linha 33-45)
+**Solução:**
+- Verifique se o STT está configurado como `pt-BR` (linha 118-120)
+- Confirme que as instruções do agente estão em português (linha 33-45)
 
 ### Problema: "Connection refused"
 
-**SoluêÂ§êÂ£o:**
-- Certifique-se de que o LiveKit server estêÂ¡ rodando
+**Solução:**
+- Certifique-se de que o LiveKit server está rodando
 - Verifique o `LIVEKIT_URL` no `.env`
 - Se local, use: `ws://localhost:7880`
 
 ---
 
-## ê°Å¸âÅ  EspecificaêÂ§êÂµes TêÂ©cnicas
+## 📊 Especificações Técnicas
 
 ### Performance:
-- **LatêÂªncia mêÂ©dia:** ~500-800ms
-- **Uso de memêÂ³ria:** ~200-300MB
+- **Latência média:** ~500-800ms
+- **Uso de memória:** ~200-300MB
 - **CPU:** Baixo (maior uso no STT/TTS)
 
 ### Limites:
-- **HistêÂ³rico de conversaêÂ§êÂ£o:** Gerenciado pelo LiveKit
-- **DuraêÂ§êÂ£o mêÂ¡xima de êÂ¡udio:** Sem limite (streaming)
-- **ConexêÂµes simultêÂ¢neas:** Depende do plano LiveKit
+- **Histórico de conversação:** Gerenciado pelo LiveKit
+- **Duração máxima de áudio:** Sem limite (streaming)
+- **Conexões simultâneas:** Depende do plano LiveKit
 
 ### Modelos Usados:
 - **STT:** Deepgram Nova-2 (pt-BR)
@@ -239,9 +241,9 @@ pip install -r requirements.txt
 
 ---
 
-## ê°Å¸ââ SeguranêÂ§a
+## 🔒 Segurança
 
-### Boas PrêÂ¡ticas:
+### Boas Práticas:
 
 1. **NUNCA** commite `.env` para git
 2. **SEMPRE** use `.env.example` como template
@@ -259,39 +261,39 @@ __pycache__/
 
 ---
 
-## ê°Å¸âË DiferenêÂ§as entre VersêÂµes
+## 📈 Diferenças entre Versões
 
 ### V3 vs V4:
 | Recurso | V3 | V4 |
 |---------|----|----|
-| STT PortuguêÂªs | ê¢Åâ¦ | ê¢Åâ¦ |
-| TTS OpenAI | ê¢Åâ¦ | ê¢Åâ¦ |
-| Hora/Data | ê¢Åâ¦ | ê¢Åâ¦ |
-| Clima | ê¢Åâ¦ Simulado | ê¢Åâ¦ Simulado |
-| Google Calendar | ê¢ÂÅ | ê¢Åâ¦ |
-| Busca Web | ê¢ÂÅ | ê¢Åâ¦ |
-| Tarefas | ê¢ÂÅ | ê¢Åâ¦ |
-| Email | ê¢ÂÅ | ê¢Åâ¦ Simulado |
-| Router Cognitivo | ê¢ÂÅ | ê¢Åâ¦ |
-| Contexto | ê¢ÂÅ | ê¢Åâ¦ |
+| STT Português | ✅ | ✅ |
+| TTS OpenAI | ✅ | ✅ |
+| Hora/Data | ✅ | ✅ |
+| Clima | ✅ Simulado | ✅ Simulado |
+| Google Calendar | ❌ | ✅ |
+| Busca Web | ❌ | ✅ |
+| Tarefas | ❌ | ✅ |
+| Email | ❌ | ✅ Simulado |
+| Router Cognitivo | ❌ | ✅ |
+| Contexto | ❌ | ✅ |
 
-**V3 êÂ© ideal se vocêÂª quer:**
-- ê¢Åâ¦ SoluêÂ§êÂ£o simples e rêÂ¡pida
-- ê¢Åâ¦ Menos dependêÂªncias
-- ê¢Åâ¦ FêÂ¡cil de entender e modificar
-- ê¢Åâ¦ Apenas conversaêÂ§êÂ£o + hora/clima
+**V3 é ideal se você quer:**
+- ✅ Solução simples e rápida
+- ✅ Menos dependências
+- ✅ Fácil de entender e modificar
+- ✅ Apenas conversação + hora/clima
 
-**V4 êÂ© ideal se vocêÂª precisa:**
-- ê¢Åâ¦ IntegraêÂ§êÂ£o com Google Calendar
-- ê¢Åâ¦ Busca web em tempo real
-- ê¢Åâ¦ Gerenciamento de tarefas
-- ê¢Åâ¦ Arquitetura modular avanêÂ§ada
+**V4 é ideal se você precisa:**
+- ✅ Integração com Google Calendar
+- ✅ Busca web em tempo real
+- ✅ Gerenciamento de tarefas
+- ✅ Arquitetura modular avançada
 
 ---
 
-## ê°Å¸â Ë Suporte
+## 🆘 Suporte
 
-### DocumentaêÂ§êÂ£o Oficial:
+### Documentação Oficial:
 - [LiveKit Docs](https://docs.livekit.io/)
 - [LiveKit Agents](https://docs.livekit.io/agents/)
 - [OpenAI API](https://platform.openai.com/docs/)
@@ -303,44 +305,40 @@ __pycache__/
 
 ---
 
-## ê°Å¸âÂ Changelog
+## 📝 Changelog
 
 ### V3.0 (Outubro 2025)
-- ê¢Åâ¦ VersêÂ£o isolada criada
-- ê¢Åâ¦ STT em portuguêÂªs (Deepgram)
-- ê¢Åâ¦ TTS OpenAI com voz natural
-- ê¢Åâ¦ Ferramentas: hora/data, clima
-- ê¢Åâ¦ InstruêÂ§êÂµes otimizadas em portuguêÂªs
-- ê¢Åâ¦ DocumentaêÂ§êÂ£o completa
+- ✅ Versão isolada criada
+- ✅ STT em português (Deepgram)
+- ✅ TTS OpenAI com voz natural
+- ✅ Ferramentas: hora/data, clima
+- ✅ Instruções otimizadas em português
+- ✅ Documentação completa
 
 ---
 
-## ê°Å¸âÅ LicenêÂ§a
+## 📜 Licença
 
-Este êÂ© um projeto educacional. Use por sua conta e risco.
+Este é um projeto educacional. Use por sua conta e risco.
 
 **Custos de API:**
-- OpenAI: ~$0.002 por minuto de conversaêÂ§êÂ£o
-- Deepgram: ~$0.0043 por minuto de êÂ¡udio
-- LiveKit: Plano gratuito disponêÂ­vel
+- OpenAI: ~$0.002 por minuto de conversação
+- Deepgram: ~$0.0043 por minuto de áudio
+- LiveKit: Plano gratuito disponível
 
 ---
 
-## ê°Å¸Å½Â¯ PrêÂ³ximos Passos
+## 🎯 Próximos Passos
 
-Depois de testar o V3, vocêÂª pode:
+Depois de testar o V3, você pode:
 
 1. **Adicionar ferramentas customizadas** no `agent.py`
-2. **Integrar APIs reais** (clima, notêÂ­cias, etc.)
-3. **Personalizar instruêÂ§êÂµes** para seu caso de uso
-4. **Migrar para V4** se precisar de recursos avanêÂ§ados
+2. **Integrar APIs reais** (clima, notícias, etc.)
+3. **Personalizar instruções** para seu caso de uso
+4. **Migrar para V4** se precisar de recursos avançados
 
 ---
 
-**ê°Å¸Å½â° Divirta-se com seu agente de voz em portuguêÂªs!**
+**🎉 Divirta-se com seu agente de voz em português!**
 
-Para dêÂºvidas ou sugestêÂµes, consulte a documentaêÂ§êÂ£o do LiveKit.
-
----
-
-Projeto  - ARCKHÉe
+Para dúvidas ou sugestões, consulte a documentação do LiveKit.

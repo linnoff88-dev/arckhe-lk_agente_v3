@@ -208,7 +208,7 @@ A: Sim! É estável e testado.
 ## 🎯 Estrutura Resumida
 
 ```
-lk_agente_v3/
+arckhe-lk_agente_v3/
 │
 ├── 🚀 EXECUTAR
 │   ├── agent.py              # Código principal
