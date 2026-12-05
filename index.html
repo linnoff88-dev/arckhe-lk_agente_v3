@@ -1,132 +1,63 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>arckhe-lk_agente_v3 — ARCKHÉ AI</title>
-<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-lk_agente_v3/capa/favicon.ico" type="image/x-icon">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}
-.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0%,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}
-.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6C67BD,#697B93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.hero p{color:#AA85B1;margin:1rem auto;max-width:700px}
-.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}
-.nav a{color:#697B93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}
-.nav a:hover{border-color:#6C67BD;color:#6C67BD}
-.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}
-.wrap h2{color:#6C67BD;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}
-.wrap h3{color:#AA85B1;font-size:1.05rem;margin:1rem 0 .5rem}
-.wrap p{margin:.8rem 0}
-.wrap strong{color:#AA85B1}
-.wrap a{color:#697B93}
-.wrap ul,.wrap ol{margin:.8rem 0 .8rem 1.3rem}
-.wrap li{margin:.4rem 0}
-pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}
-code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#AA85B1;font-size:.9em}
-table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}
-th{background:#14141f;color:#6C67BD;text-align:left;padding:.6rem;border:1px solid #26263a}
-td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}
-img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}
-.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}
-.rodape a{color:#697B93}
-</style>
-</head>
-<body>
-<div class="hero"><h1>arckhe-lk_agente_v3</h1><p>Data: Outubro 2025</p></div>
-<div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-lk_agente_v3/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-lk_agente_v3/guia/">Guia</a></div>
-<div class="wrap">
-<p><a href="capa/capa.png">![arckhe-lk_agente_v3 — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-lk_agente_v3/)</p>
-<h1>🎙️ LiveKit Agent V3 - Versão Isolada</h1>
-<p><strong>Versão:</strong> 3.0</p>
-<p><strong>Data:</strong> Outubro 2025</p>
-<p><strong>Status:</strong> Estável e Funcional</p>
-<p>---</p>
-<h2>📋 Sobre</h2>
-<p>Agente de voz simples em português brasileiro para LiveKit.</p>
-<h3>✨ Características:</h3>
-<ul>
-<li>✅ <strong>STT:</strong> Deepgram Nova-2 (português brasileiro)</li>
-<li>✅ <strong>LLM:</strong> OpenAI GPT-4o-mini</li>
-<li>✅ <strong>TTS:</strong> OpenAI TTS (voz "alloy")</li>
-<li>✅ <strong>Idioma:</strong> Português brasileiro natural</li>
-</ul>
-<h3>🛠️ Ferramentas Disponíveis:</h3>
-<p>1. <strong><code>get_current_time()</code></strong> - Consulta hora e data</p>
-<ul>
-<li>Exemplo: _"Que horas são?"_</li>
-<li>Exemplo: _"Que dia é hoje?"_</li>
-</ul>
-<p>2. <strong><code>get_weather(city)</code></strong> - Clima simulado</p>
-<ul>
-<li>Exemplo: _"Como está o tempo em São Paulo?"_</li>
-<li>Exemplo: _"Qual a temperatura no Rio?"_</li>
-</ul>
-<p>---</p>
-<h2>🚀 Instalação</h2>
-<h3>1. **Requisitos:**</h3>
-<ul>
-<li>Python 3.10+</li>
-<li>Conta LiveKit</li>
-<li>API Keys: OpenAI, Deepgram</li>
-</ul>
-<h3>2. **Criar ambiente virtual:**</h3>
-<pre>
+<!DOCTYPE html> <html lang="pt-BR"> <head> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <title>arckhe-lk_agente_v3 — ARCKHÉ AI</title> <link rel="icon" href="https://linnoff88-dev.github.io/arckhe-lk_agente_v3/capa/favicon.ico" type="image/x-icon"> <style>*{box-sizing:border-box;margin:0;padding:0}body{font-family:Sora,'Segoe UI',system-ui,sans-serif;background:#0a0a14;color:#e8e6e0;min-height:100vh;line-height:1.6}.hero{background:radial-gradient(ellipse at 30% 20%,#1a1a2e 0,#0a0a14 70%);padding:3rem 1.5rem;text-align:center;border-bottom:1px solid #26263a}.hero h1{font-size:2.3rem;background:linear-gradient(135deg,#6c67bd,#697b93);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}.hero p{color:#aa85b1;margin:1rem auto;max-width:700px}.nav{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;padding:1rem}.nav a{color:#697b93;text-decoration:none;padding:.5rem 1rem;border:1px solid #26263a;border-radius:8px}.nav a:hover{border-color:#6c67bd;color:#6c67bd}.wrap{max-width:860px;margin:0 auto;padding:2rem 1.5rem}.wrap h2{color:#6c67bd;font-size:1.3rem;margin:1.8rem 0 .8rem;border-bottom:1px solid #26263a;padding-bottom:.4rem}.wrap h3{color:#aa85b1;font-size:1.05rem;margin:1rem 0 .5rem}.wrap p{margin:.8rem 0}.wrap strong{color:#aa85b1}.wrap a{color:#697b93}.wrap ol,.wrap ul{margin:.8rem 0 .8rem 1.3rem}.wrap li{margin:.4rem 0}pre{background:#14141f;border:1px solid #26263a;border-radius:8px;padding:1rem;overflow-x:auto;margin:1rem 0;font-size:.85rem;color:#d8b4fe}code{background:#1a1a2e;padding:.1rem .3rem;border-radius:4px;color:#aa85b1;font-size:.9em}table{width:100%;border-collapse:collapse;margin:1rem 0;font-size:.88rem}th{background:#14141f;color:#6c67bd;text-align:left;padding:.6rem;border:1px solid #26263a}td{padding:.6rem;border:1px solid #26263a;color:#c7c2d0}img{max-width:100%;height:auto;border-radius:8px;margin:1rem 0}.rodape{text-align:center;padding:2rem;color:#6b6880;font-size:.85rem}.rodape a{color:#697b93}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> </head> <body> <div class="hero"><h1>arckhe-lk_agente_v3</h1><p>Data: Outubro 2025</p></div> <div class="nav"><a href="https://linnoff88-dev.github.io/arckhe-lk_agente_v3/">Início</a><a href="https://linnoff88-dev.github.io/arckhe-lk_agente_v3/guia/">Guia</a></div> <div class="wrap"> <p><a href="capa/capa.png">![arckhe-lk_agente_v3 — ARCKHÉ AI</a>](https://linnoff88-dev.github.io/arckhe-lk_agente_v3/)</p> <h1>🎙️ LiveKit Agent V3 - Versão Isolada</h1> <p><strong>Versão:</strong> 3.0</p> <p><strong>Data:</strong> Outubro 2025</p> <p><strong>Status:</strong> Estável e Funcional</p> <p>---</p> <h2>📋 Sobre</h2> <p>Agente de voz simples em português brasileiro para LiveKit.</p> <h3>✨ Características:</h3> <ul> <li>✅ <strong>STT:</strong> Deepgram Nova-2 (português brasileiro)</li> <li>✅ <strong>LLM:</strong> OpenAI GPT-4o-mini</li> <li>✅ <strong>TTS:</strong> OpenAI TTS (voz "alloy")</li> <li>✅ <strong>Idioma:</strong> Português brasileiro natural</li> </ul> <h3>🛠️ Ferramentas Disponíveis:</h3> <p>1. <strong><code>get_current_time()</code></strong> - Consulta hora e data</p> <ul> <li>Exemplo: _"Que horas são?"_</li> <li>Exemplo: _"Que dia é hoje?"_</li> </ul> <p>2. <strong><code>get_weather(city)</code></strong> - Clima simulado</p> <ul> <li>Exemplo: _"Como está o tempo em São Paulo?"_</li> <li>Exemplo: _"Qual a temperatura no Rio?"_</li> </ul> <p>---</p> <h2>🚀 Instalação</h2> <h3>1. **Requisitos:**</h3> <ul> <li>Python 3.10+</li> <li>Conta LiveKit</li> <li>API Keys: OpenAI, Deepgram</li> </ul> <h3>2. **Criar ambiente virtual:**</h3> <pre>
 python -m venv venv
-</pre>
-<h3>3. **Ativar ambiente virtual:**</h3>
-<p><strong>Windows:</strong></p>
-<pre>
+</pre> <h3>3. **Ativar ambiente virtual:**</h3> <p><strong>Windows:</strong></p> <pre>
 venv\Scripts\activate
-</pre>
-<p><strong>Linux/Mac:</strong></p>
-<pre>
+</pre> <p><strong>Linux/Mac:</strong></p> <pre>
 source venv/bin/activate
-</pre>
-<h3>4. **Instalar dependências:**</h3>
-<pre>
+</pre> <h3>4. **Instalar dependências:**</h3> <pre>
 pip install -r requirements.txt
-</pre>
-<h3>5. **Configurar variáveis de ambiente:**</h3>
-<p>Copie <code>.env.example</code> para <code>.env</code>:</p>
-<pre>
+</pre> <h3>5. **Configurar variáveis de ambiente:**</h3> <p>Copie <code>.env.example</code> para <code>.env</code>:</p> <pre>
 copy .env.example .env
-</pre>
-<p>Edite <code>.env</code> com suas chaves:</p>
-<pre>
+</pre> <p>Edite <code>.env</code> com suas chaves:</p> <pre>
 LIVEKIT_URL=ws://localhost:7880
 LIVEKIT_API_KEY=sua_key
 LIVEKIT_API_SECRET=sua_secret
 OPENAI_API_KEY=sk-...
 DEEPGRAM_API_KEY=...
-</pre>
-<p>---</p>
-<h2>🎬 Como Usar</h2>
-<h3>**Opção 1: Script de inicialização (Windows)**</h3>
-<pre>
+</pre> <p>---</p> <h2>🎬 Como Usar</h2> <h3>**Opção 1: Script de inicialização (Windows)**</h3> <pre>
 start.bat
-</pre>
-<h3>**Opção 2: Comando direto**</h3>
-<pre>
+</pre> <h3>**Opção 2: Comando direto**</h3> <pre>
 python agent.py dev
-</pre>
-<h3>**Opção 3: Em produção**</h3>
-<pre>
+</pre> <h3>**Opção 3: Em produção**</h3> <pre>
 python agent.py start
-</pre>
-<p>---</p>
-<h2>💬 Exemplos de Uso</h2>
-<p>Após iniciar o agente, conecte-se via LiveKit client e teste:</p>
-<h3>Consultar Hora:</h3>
-<pre>
+</pre> <p>---</p> <h2>💬 Exemplos de Uso</h2> <p>Após iniciar o agente, conecte-se via LiveKit client e teste:</p> <h3>Consultar Hora:</h3> <pre>
 👤 &quot;Que horas são?&quot;
 🤖 &quot;Agora são 14:35. Hoje é sexta-feira, 12 de outubro de 2025.&quot;
 
 👤 &quot;Que horas são em Nova York?&quot;
 🤖 &quot;Em Nova York, agora são 07:35. Hoje é sexta-feira, 12 de outubro de 2025.&quot;
-</pre>
-<h3>Consultar Clima:</h3>
-<pre>
+</pre> <h3>Consultar Clima:</h3> <pre>
 👤 &quot;Como está o tempo em São Paulo?&quot;
 🤖 &quot;☀️ Previsão para São Paulo:
      • Condição: ensolarado
@@ -140,18 +71,13 @@ python agent.py start
      • Temperatura: 22°C (sensação de 20°C)
      • Umidade: 85%
      • Vento: 20 km/h&quot;
-</pre>
-<h3>Conversação Geral:</h3>
-<pre>
+</pre> <h3>Conversação Geral:</h3> <pre>
 👤 &quot;Oi, tudo bem?&quot;
 🤖 &quot;Olá! Tudo ótimo, obrigado! Como posso te ajudar hoje?&quot;
 
 👤 &quot;Me conte uma piada&quot;
 🤖 &quot;Por que o livro de matemática se suicidou? Porque tinha muitos problemas!&quot;
-</pre>
-<p>---</p>
-<h2>📁 Estrutura de Arquivos</h2>
-<pre>
+</pre> <p>---</p> <h2>📁 Estrutura de Arquivos</h2> <pre>
 lk_agente_v3/
 ├── agent.py            # Código principal do agente
 ├── requirements.txt    # Dependências Python
@@ -160,176 +86,65 @@ lk_agente_v3/
 ├── start.bat          # Script de inicialização (Windows)
 ├── README.md          # Esta documentação
 └── venv/              # Ambiente virtual (criado após instalação)
-</pre>
-<p>---</p>
-<h2>🔧 Configuração Avançada</h2>
-<h3>Mudar Voz do TTS:</h3>
-<p>Edite <code>agent.py</code> na linha 127:</p>
-<pre>
+</pre> <p>---</p> <h2>🔧 Configuração Avançada</h2> <h3>Mudar Voz do TTS:</h3> <p>Edite <code>agent.py</code> na linha 127:</p> <pre>
 tts=openai.TTS(
     voice=&quot;alloy&quot;  # Opções: alloy, echo, fable, onyx, nova, shimmer
 )
-</pre>
-<p><strong>Vozes disponíveis:</strong></p>
-<ul>
-<li><code>alloy</code> - Voz neutra (padrão)</li>
-<li><code>echo</code> - Voz masculina</li>
-<li><code>fable</code> - Voz britânica</li>
-<li><code>onyx</code> - Voz profunda</li>
-<li><code>nova</code> - Voz feminina</li>
-<li><code>shimmer</code> - Voz suave</li>
-</ul>
-<h3>Mudar Modelo LLM:</h3>
-<p>Edite <code>agent.py</code> na linha 124:</p>
-<pre>
+</pre> <p><strong>Vozes disponíveis:</strong></p> <ul> <li><code>alloy</code> - Voz neutra (padrão)</li> <li><code>echo</code> - Voz masculina</li> <li><code>fable</code> - Voz britânica</li> <li><code>onyx</code> - Voz profunda</li> <li><code>nova</code> - Voz feminina</li> <li><code>shimmer</code> - Voz suave</li> </ul> <h3>Mudar Modelo LLM:</h3> <p>Edite <code>agent.py</code> na linha 124:</p> <pre>
 llm=openai.LLM(model=&quot;gpt-4o-mini&quot;)  # Pode usar: gpt-4, gpt-3.5-turbo, etc
-</pre>
-<h3>Desabilitar Logging:</h3>
-<p>Edite <code>agent.py</code> na linha 24:</p>
-<pre>
+</pre> <h3>Desabilitar Logging:</h3> <p>Edite <code>agent.py</code> na linha 24:</p> <pre>
 logging.basicConfig(level=logging.WARNING)  # Menos verboso
-</pre>
-<p>---</p>
-<h2>🐛 Troubleshooting</h2>
-<h3>Problema: &quot;ModuleNotFoundError: No module named &#x27;livekit&#x27;&quot;</h3>
-<p><strong>Solução:</strong></p>
-<pre>
+</pre> <p>---</p> <h2>🐛 Troubleshooting</h2> <h3>Problema: &quot;ModuleNotFoundError: No module named &#x27;livekit&#x27;&quot;</h3> <p><strong>Solução:</strong></p> <pre>
 # Certifique-se de estar no ambiente virtual
 venv\Scripts\activate
 
 # Reinstale as dependências
 pip install -r requirements.txt
-</pre>
-<h3>Problema: &quot;Invalid API key&quot;</h3>
-<p><strong>Solução:</strong></p>
-<ul>
-<li>Verifique se <code>.env</code> existe e está configurado corretamente</li>
-<li>Confirme que as chaves API estão válidas</li>
-<li>Certifique-se de não ter espaços extras no <code>.env</code></li>
-</ul>
-<h3>Problema: Agente não responde em português</h3>
-<p><strong>Solução:</strong></p>
-<ul>
-<li>Verifique se o STT está configurado como <code>pt-BR</code> (linha 118-120)</li>
-<li>Confirme que as instruções do agente estão em português (linha 33-45)</li>
-</ul>
-<h3>Problema: &quot;Connection refused&quot;</h3>
-<p><strong>Solução:</strong></p>
-<ul>
-<li>Certifique-se de que o LiveKit server está rodando</li>
-<li>Verifique o <code>LIVEKIT_URL</code> no <code>.env</code></li>
-<li>Se local, use: <code>ws://localhost:7880</code></li>
-</ul>
-<p>---</p>
-<h2>📊 Especificações Técnicas</h2>
-<h3>Performance:</h3>
-<ul>
-<li><strong>Latência média:</strong> ~500-800ms</li>
-<li><strong>Uso de memória:</strong> ~200-300MB</li>
-<li><strong>CPU:</strong> Baixo (maior uso no STT/TTS)</li>
-</ul>
-<h3>Limites:</h3>
-<ul>
-<li><strong>Histórico de conversação:</strong> Gerenciado pelo LiveKit</li>
-<li><strong>Duração máxima de áudio:</strong> Sem limite (streaming)</li>
-<li><strong>Conexões simultâneas:</strong> Depende do plano LiveKit</li>
-</ul>
-<h3>Modelos Usados:</h3>
-<ul>
-<li><strong>STT:</strong> Deepgram Nova-2 (pt-BR)</li>
-<li><strong>LLM:</strong> OpenAI GPT-4o-mini</li>
-<li><strong>TTS:</strong> OpenAI TTS</li>
-</ul>
-<p>---</p>
-<h2>🔒 Segurança</h2>
-<h3>Boas Práticas:</h3>
-<p>1. <strong>NUNCA</strong> commite <code>.env</code> para git</p>
-<p>2. <strong>SEMPRE</strong> use <code>.env.example</code> como template</p>
-<p>3. <strong>ROTACIONE</strong> suas API keys regularmente</p>
-<p>4. <strong>MONITORE</strong> uso de API para evitar custos inesperados</p>
-<h3>Arquivo `.gitignore`:</h3>
-<pre>
+</pre> <h3>Problema: &quot;Invalid API key&quot;</h3> <p><strong>Solução:</strong></p> <ul> <li>Verifique se <code>.env</code> existe e está configurado corretamente</li> <li>Confirme que as chaves API estão válidas</li> <li>Certifique-se de não ter espaços extras no <code>.env</code></li> </ul> <h3>Problema: Agente não responde em português</h3> <p><strong>Solução:</strong></p> <ul> <li>Verifique se o STT está configurado como <code>pt-BR</code> (linha 118-120)</li> <li>Confirme que as instruções do agente estão em português (linha 33-45)</li> </ul> <h3>Problema: &quot;Connection refused&quot;</h3> <p><strong>Solução:</strong></p> <ul> <li>Certifique-se de que o LiveKit server está rodando</li> <li>Verifique o <code>LIVEKIT_URL</code> no <code>.env</code></li> <li>Se local, use: <code>ws://localhost:7880</code></li> </ul> <p>---</p> <h2>📊 Especificações Técnicas</h2> <h3>Performance:</h3> <ul> <li><strong>Latência média:</strong> ~500-800ms</li> <li><strong>Uso de memória:</strong> ~200-300MB</li> <li><strong>CPU:</strong> Baixo (maior uso no STT/TTS)</li> </ul> <h3>Limites:</h3> <ul> <li><strong>Histórico de conversação:</strong> Gerenciado pelo LiveKit</li> <li><strong>Duração máxima de áudio:</strong> Sem limite (streaming)</li> <li><strong>Conexões simultâneas:</strong> Depende do plano LiveKit</li> </ul> <h3>Modelos Usados:</h3> <ul> <li><strong>STT:</strong> Deepgram Nova-2 (pt-BR)</li> <li><strong>LLM:</strong> OpenAI GPT-4o-mini</li> <li><strong>TTS:</strong> OpenAI TTS</li> </ul> <p>---</p> <h2>🔒 Segurança</h2> <h3>Boas Práticas:</h3> <p>1. <strong>NUNCA</strong> commite <code>.env</code> para git</p> <p>2. <strong>SEMPRE</strong> use <code>.env.example</code> como template</p> <p>3. <strong>ROTACIONE</strong> suas API keys regularmente</p> <p>4. <strong>MONITORE</strong> uso de API para evitar custos inesperados</p> <h3>Arquivo `.gitignore`:</h3> <pre>
 .env
 venv/
 __pycache__/
 *.pyc
 *.log
-</pre>
-<p>---</p>
-<h2>📈 Diferenças entre Versões</h2>
-<h3>V3 vs V4:</h3>
-<table>
-<tr><th>Recurso</th><th>V3</th><th>V4</th></tr>
-<tr><th>STT Português</th><th>✅</th><th>✅</th></tr>
-<tr><th>TTS OpenAI</th><th>✅</th><th>✅</th></tr>
-<tr><th>Hora/Data</th><th>✅</th><th>✅</th></tr>
-<tr><th>Clima</th><th>✅ Simulado</th><th>✅ Simulado</th></tr>
-<tr><th>Google Calendar</th><th>❌</th><th>✅</th></tr>
-<tr><th>Busca Web</th><th>❌</th><th>✅</th></tr>
-<tr><th>Tarefas</th><th>❌</th><th>✅</th></tr>
-<tr><th>Email</th><th>❌</th><th>✅ Simulado</th></tr>
-<tr><th>Router Cognitivo</th><th>❌</th><th>✅</th></tr>
-<tr><th>Contexto</th><th>❌</th><th>✅</th></tr>
-</table>
-<p><strong>V3 é ideal se você quer:</strong></p>
-<ul>
-<li>✅ Solução simples e rápida</li>
-<li>✅ Menos dependências</li>
-<li>✅ Fácil de entender e modificar</li>
-<li>✅ Apenas conversação + hora/clima</li>
-</ul>
-<p><strong>V4 é ideal se você precisa:</strong></p>
-<ul>
-<li>✅ Integração com Google Calendar</li>
-<li>✅ Busca web em tempo real</li>
-<li>✅ Gerenciamento de tarefas</li>
-<li>✅ Arquitetura modular avançada</li>
-</ul>
-<p>---</p>
-<h2>🆘 Suporte</h2>
-<h3>Documentação Oficial:</h3>
-<ul>
-<li><a href="https://docs.livekit.io/">LiveKit Docs</a></li>
-<li><a href="https://docs.livekit.io/agents/">LiveKit Agents</a></li>
-<li><a href="https://platform.openai.com/docs/">OpenAI API</a></li>
-<li><a href="https://developers.deepgram.com/">Deepgram API</a></li>
-</ul>
-<h3>Issues Comuns:</h3>
-<ul>
-<li><a href="https://github.com/livekit/livekit/discussions">LiveKit Community</a></li>
-<li><a href="https://community.openai.com/">OpenAI Community</a></li>
-</ul>
-<p>---</p>
-<h2>📝 Changelog</h2>
-<h3>V3.0 (Outubro 2025)</h3>
-<ul>
-<li>✅ Versão isolada criada</li>
-<li>✅ STT em português (Deepgram)</li>
-<li>✅ TTS OpenAI com voz natural</li>
-<li>✅ Ferramentas: hora/data, clima</li>
-<li>✅ Instruções otimizadas em português</li>
-<li>✅ Documentação completa</li>
-</ul>
-<p>---</p>
-<h2>📜 Licença</h2>
-<p>Este é um projeto educacional. Use por sua conta e risco.</p>
-<p><strong>Custos de API:</strong></p>
-<ul>
-<li>OpenAI: ~$0.002 por minuto de conversação</li>
-<li>Deepgram: ~$0.0043 por minuto de áudio</li>
-<li>LiveKit: Plano gratuito disponível</li>
-</ul>
-<p>---</p>
-<h2>🎯 Próximos Passos</h2>
-<p>Depois de testar o V3, você pode:</p>
-<p>1. <strong>Adicionar ferramentas customizadas</strong> no <code>agent.py</code></p>
-<p>2. <strong>Integrar APIs reais</strong> (clima, notícias, etc.)</p>
-<p>3. <strong>Personalizar instruções</strong> para seu caso de uso</p>
-<p>4. <strong>Migrar para V4</strong> se precisar de recursos avançados</p>
-<p>---</p>
-<p><strong>🎉 Divirta-se com seu agente de voz em português!</strong></p>
-<p>Para dúvidas ou sugestões, consulte a documentação do LiveKit.</p>
-</div>
-<div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-lk_agente_v3">arckhe-lk_agente_v3</a></div>
-</body>
-</html>
+</pre> <p>---</p> <h2>📈 Diferenças entre Versões</h2> <h3>V3 vs V4:</h3> <table> <tr><th>Recurso</th><th>V3</th><th>V4</th></tr> <tr><th>STT Português</th><th>✅</th><th>✅</th></tr> <tr><th>TTS OpenAI</th><th>✅</th><th>✅</th></tr> <tr><th>Hora/Data</th><th>✅</th><th>✅</th></tr> <tr><th>Clima</th><th>✅ Simulado</th><th>✅ Simulado</th></tr> <tr><th>Google Calendar</th><th>❌</th><th>✅</th></tr> <tr><th>Busca Web</th><th>❌</th><th>✅</th></tr> <tr><th>Tarefas</th><th>❌</th><th>✅</th></tr> <tr><th>Email</th><th>❌</th><th>✅ Simulado</th></tr> <tr><th>Router Cognitivo</th><th>❌</th><th>✅</th></tr> <tr><th>Contexto</th><th>❌</th><th>✅</th></tr> </table> <p><strong>V3 é ideal se você quer:</strong></p> <ul> <li>✅ Solução simples e rápida</li> <li>✅ Menos dependências</li> <li>✅ Fácil de entender e modificar</li> <li>✅ Apenas conversação + hora/clima</li> </ul> <p><strong>V4 é ideal se você precisa:</strong></p> <ul> <li>✅ Integração com Google Calendar</li> <li>✅ Busca web em tempo real</li> <li>✅ Gerenciamento de tarefas</li> <li>✅ Arquitetura modular avançada</li> </ul> <p>---</p> <h2>🆘 Suporte</h2> <h3>Documentação Oficial:</h3> <ul> <li><a href="https://docs.livekit.io/">LiveKit Docs</a></li> <li><a href="https://docs.livekit.io/agents/">LiveKit Agents</a></li> <li><a href="https://platform.openai.com/docs/">OpenAI API</a></li> <li><a href="https://developers.deepgram.com/">Deepgram API</a></li> </ul> <h3>Issues Comuns:</h3> <ul> <li><a href="https://github.com/livekit/livekit/discussions">LiveKit Community</a></li> <li><a href="https://community.openai.com/">OpenAI Community</a></li> </ul> <p>---</p> <h2>📝 Changelog</h2> <h3>V3.0 (Outubro 2025)</h3> <ul> <li>✅ Versão isolada criada</li> <li>✅ STT em português (Deepgram)</li> <li>✅ TTS OpenAI com voz natural</li> <li>✅ Ferramentas: hora/data, clima</li> <li>✅ Instruções otimizadas em português</li> <li>✅ Documentação completa</li> </ul> <p>---</p> <h2>📜 Licença</h2> <p>Este é um projeto educacional. Use por sua conta e risco.</p> <p><strong>Custos de API:</strong></p> <ul> <li>OpenAI: ~$0.002 por minuto de conversação</li> <li>Deepgram: ~$0.0043 por minuto de áudio</li> <li>LiveKit: Plano gratuito disponível</li> </ul> <p>---</p> <h2>🎯 Próximos Passos</h2> <p>Depois de testar o V3, você pode:</p> <p>1. <strong>Adicionar ferramentas customizadas</strong> no <code>agent.py</code></p> <p>2. <strong>Integrar APIs reais</strong> (clima, notícias, etc.)</p> <p>3. <strong>Personalizar instruções</strong> para seu caso de uso</p> <p>4. <strong>Migrar para V4</strong> se precisar de recursos avançados</p> <p>---</p> <p><strong>🎉 Divirta-se com seu agente de voz em português!</strong></p> <p>Para dúvidas ou sugestões, consulte a documentação do LiveKit.</p> </div> <div class="rodape">ARCKHÉ AI · <a href="https://github.com/linnoff88-dev/arckhe-lk_agente_v3">arckhe-lk_agente_v3</a></div> <script> (function () {
+  try {
+    var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+    var p = {};
+    try { var raw = localStorage.getItem('arckhe.prefs');
+      if (raw) { var j = JSON.parse(raw); if (j && typeof j === 'object') p = j; } } catch (e) {}
+    var html = document.documentElement;
+    function set(k, v) { p[k] = v; try { localStorage.setItem('arckhe.prefs', JSON.stringify(p)); } catch (e) {} apply(); }
+    function apply() {
+      var t = p.theme || DEF.theme; if (t === 'dark') t = 'escuro';
+      var f = p.font || DEF.font; var s = p.fontScale || DEF.fontScale; var w = p.lineWidth || DEF.lineWidth;
+      html.setAttribute('data-theme', t);
+      try { html.style.colorScheme = (t === 'escuro') ? 'dark' : 'light'; } catch (e) {}
+      html.setAttribute('data-font', f);
+      html.setAttribute('data-fontscale', String(s));
+      html.setAttribute('data-line-width', String(w));
+      var sel = '[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]';
+      document.querySelectorAll(sel).forEach(function (b) {
+        var key, val;
+        if (b.hasAttribute('data-arckhe-set-theme')) { key = 'theme'; val = b.getAttribute('data-arckhe-set-theme'); }
+        else if (b.hasAttribute('data-arckhe-set-font')) { key = 'font'; val = b.getAttribute('data-arckhe-set-font'); }
+        else if (b.hasAttribute('data-arckhe-set-fontscale')) { key = 'fontScale'; val = b.getAttribute('data-arckhe-set-fontscale'); }
+        else { key = 'lineWidth'; val = b.getAttribute('data-arckhe-set-linewidth'); }
+        var cur = p[key] != null ? String(p[key]) : String(DEF[key]);
+        if (key === 'theme' && cur === 'dark') cur = 'escuro';
+        var on = cur === String(val);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+        b.classList.toggle('is-active', on);
+      });
+    }
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-arckhe-set-theme],[data-arckhe-set-font],[data-arckhe-set-fontscale],[data-arckhe-set-linewidth]');
+      if (!b) return;
+      if (b.hasAttribute('data-arckhe-set-theme')) set('theme', b.getAttribute('data-arckhe-set-theme'));
+      else if (b.hasAttribute('data-arckhe-set-font')) set('font', b.getAttribute('data-arckhe-set-font'));
+      else if (b.hasAttribute('data-arckhe-set-fontscale')) set('fontScale', +b.getAttribute('data-arckhe-set-fontscale'));
+      else set('lineWidth', +b.getAttribute('data-arckhe-set-linewidth'));
+    });
+    apply();
+  } catch (err) {}
+})(); </script>
+</body> </html> 
