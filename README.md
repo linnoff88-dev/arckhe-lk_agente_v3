@@ -1,4 +1,4 @@
-[![arckhe-lk_agente_v3 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lk_agente_v3/)
+[![arckhe-lk_agente_v3 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-lk_agente_v3/guia/)
 
 # 🎙️ LiveKit Agent V3 - Versão Isolada
 
